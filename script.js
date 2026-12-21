@@ -17,30 +17,6 @@ function ppChips(buttons, attr, onPick) {
   });
 }
 
-// Price checker: same rules the stations charge.
-// $0.50 to start, $2 for every started 30 minutes, $16 max per rental (unlock included).
-(function () {
-  var price = document.getElementById("pp-price");
-  var note = document.getElementById("pp-note");
-  var breakdown = document.getElementById("pp-breakdown");
-  var buttons = document.querySelectorAll("button[data-min]");
-  if (!price || !buttons.length) return;
-  function money(cents) {
-    return "$" + (cents / 100).toFixed(2).replace(/\.00$/, "");
-  }
-  ppChips(buttons, "min", function (value) {
-    var minutes = Number(value);
-    var blocks = Math.ceil(minutes / 30);
-    var raw = 50 + 200 * blocks;
-    var capped = raw > 1600;
-    price.textContent = money(Math.min(raw, 1600));
-    note.textContent = capped ? "the max, however long" : "total";
-    breakdown.textContent = capped
-      ? "Every rental tops out at $16, so the rest of the day is free, as long as it comes back within 24 hours."
-      : "$0.50 to start, plus " + blocks + " × $2 for " + blocks * 30 + " minutes.";
-  });
-})();
-
 // Host earnings estimate: rentals a week × about $4.50 a rental, host keeps 10–20%.
 (function () {
   var earn = document.getElementById("pp-earn");
@@ -57,22 +33,21 @@ function ppChips(buttons, attr, onPick) {
   });
 })();
 
-// Example promos on the screen mockup.
+// Sample ads on the screen mockup.
 (function () {
-  var promos = [
-    { kicker: "Every weekday", title: "Happy hour 4–7", line: "$5 drafts and half-price apps", bg: "#12351F" },
-    { kicker: "Thursdays at 7", title: "League night", line: "Sign up at the front desk", bg: "#10233F" },
-    { kicker: "Just added", title: "Smash burgers", line: "Ask your server about today’s special", bg: "#3A1206" },
+  var ads = [
+    { src: "assets/ad-burger.jpg", alt: "Sample ad: Double smash burger with fries and a drink, $12" },
+    { src: "assets/ad-drinks.jpg", alt: "Sample ad: Happy hour every day 4 to 7 PM, $5 draft beers and $7 margaritas" },
+    { src: "assets/ad-league.jpg", alt: "Sample ad: Pickleball league night Thursdays at 7 PM, sign up at the front desk" },
   ];
-  var screen = document.getElementById("pp-promo-screen");
+  var img = document.getElementById("pp-promo-img");
   var buttons = document.querySelectorAll("button[data-promo]");
-  if (!screen || !buttons.length) return;
+  if (!img || !buttons.length) return;
+  ads.forEach(function (a) { new Image().src = a.src; }); // preload so switching is instant
   ppChips(buttons, "promo", function (value) {
-    var p = promos[Number(value)];
-    screen.style.background = p.bg;
-    document.getElementById("pp-promo-kicker").textContent = p.kicker;
-    document.getElementById("pp-promo-title").textContent = p.title;
-    document.getElementById("pp-promo-line").textContent = p.line;
+    var a = ads[Number(value)];
+    img.src = a.src;
+    img.alt = a.alt;
   });
 })();
 

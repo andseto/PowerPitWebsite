@@ -7,7 +7,7 @@ A plain static site: no build step, no framework.
 ```
 index.html     the page
 styles.css     animations and a few shared styles
-script.js      price checker, host earnings estimate, screen promo examples, business inquiry form
+script.js      host earnings estimate, sample ads on the screen, business inquiry form
 assets/        logo, racer mascot, station and power bank photos, favicon
 ```
 
@@ -36,8 +36,8 @@ If saving fails, the form offers to send the same details by email instead.
 ## Before launch
 
 - Contact email (business button and footer): powerpitpowerbanks@gmail.com.
-- The host share (10–20%) and the earnings estimate (about $4.50 a rental) are written in `index.html` and `script.js`. Update both if they change.
-- Prices on the page match the stations: $0.50 to start, $2 for every 30 minutes, $16 max per rental, only $0.50 if returned within 1 minute, $5 card hold, $45 lost fee after 24 hours. If the pricing plan changes in the dashboard, update `index.html` and `script.js` to match.
+- The host share (10–20%), the earnings estimate (about $4.50 a rental) and the rental prices are written in `index.html` and `script.js`. Update both if they change.
+- Prices on the page match the stations: $0.50 to start, $2 for every 30 minutes, $16 max per rental, only $0.50 if returned within 1 minute, $45 lost fee after 24 hours.
 
 ## Where it came from
 

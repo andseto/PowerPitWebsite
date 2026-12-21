@@ -28,7 +28,7 @@ Any static host works. For example:
 
 ## Before launch
 
-- Replace `[YOUR EMAIL]` (the "Get a station for your business" button and the footer's Contact link) with the real contact address.
+- Contact email (business button and footer): powerpitpowerbanks@gmail.com.
 - Prices on the page match the stations: $0.50 to start, $2 for every 30 minutes, $16 max per rental, only $0.50 if returned within 1 minute, $5 card hold, $45 lost fee after 24 hours. If the pricing plan changes in the dashboard, update `index.html` and `script.js` to match.
 
 ## Where it came from

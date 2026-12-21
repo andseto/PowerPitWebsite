@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PowerPit: charge on the go</title>
+<meta name="description" content="Rent a charged power bank from a PowerPit station. Tap your card or phone, charge on the go, and return it to any station. $0.50 to start, $2 every 30 minutes, $16 max.">
+<meta property="og:title" content="PowerPit: charge on the go">
+<meta property="og:description" content="Low battery? Make a pit stop. Rent a power bank and return it to any PowerPit station.">
+<meta property="og:image" content="assets/racer.png">
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Saira:ital,wght@0,400;0,500;0,600;0,700;0,800;1,700;1,800;1,900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div style="font-family: 'Saira', system-ui, sans-serif; color: #141414; background: #fff; overflow: hidden">
+
+<!-- Nav -->
+<header style="max-width: 1240px; margin: 0 auto; padding: 22px 32px; display: flex; align-items: center; gap: 28px; flex-wrap: wrap">
+<a href="#top" aria-label="PowerPit home" style="display: flex"><img src="assets/wordmark.png" alt="PowerPit" style="height: 40px; width: auto"></a>
+<nav style="display: flex; gap: 26px; flex-wrap: wrap; margin-left: auto; font-weight: 600; font-size: 16px">
+<a href="#how" style="color: #141414; text-decoration: none">How it works</a>
+<a href="#pricing" style="color: #141414; text-decoration: none">Pricing</a>
+<a href="#hosts" style="color: #141414; text-decoration: none">For businesses</a>
+<a href="#faq" style="color: #141414; text-decoration: none">FAQ</a>
+</nav>
+<a href="#hosts" class="pp-btn" style="background: #141414; color: #fff; text-decoration: none; font-weight: 700; padding: 12px 20px; border-radius: 999px; font-size: 15px">Host a station</a>
+</header>
+
+<!-- Hero -->
+<section id="top" style="max-width: 1240px; margin: 0 auto; padding: 40px 32px 70px; display: flex; flex-wrap: wrap; align-items: center; gap: 40px">
+<div style="flex: 1 1 460px; min-width: 0">
+<h1 style="margin: 0; font-size: clamp(52px, 7vw, 96px); line-height: .92; font-weight: 900; font-style: italic; letter-spacing: -0.03em">Low battery?<br><span style="color: #E10600">Make a pit stop.</span></h1>
+<p style="margin: 26px 0 0; font-size: 21px; line-height: 1.5; max-width: 34ch; color: #3A3A3A">Grab a charged power bank from a PowerPit station, tap your card or phone, and drop it back at any station when you're done.</p>
+<div style="display: flex; gap: 14px; flex-wrap: wrap; margin-top: 32px">
+<a href="#how" class="pp-btn" style="background: #E10600; color: #fff; text-decoration: none; font-weight: 700; font-size: 17px; padding: 16px 26px; border-radius: 999px">See how it works</a>
+<a href="#pricing" class="pp-btn" style="background: #fff; color: #141414; text-decoration: none; font-weight: 700; font-size: 17px; padding: 14px 24px; border-radius: 999px; border: 2px solid #141414">Pricing</a>
+</div>
+<ul style="list-style: none; padding: 0; margin: 34px 0 0; display: flex; gap: 22px; flex-wrap: wrap; font-weight: 600; font-size: 15px; color: #3A3A3A">
+<li style="display: flex; align-items: center; gap: 8px"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#E10600" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5 10 17.5 19 7"/></svg>No app</li>
+<li style="display: flex; align-items: center; gap: 8px"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#E10600" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5 10 17.5 19 7"/></svg>No sign-up</li>
+<li style="display: flex; align-items: center; gap: 8px"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#E10600" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5 10 17.5 19 7"/></svg>Return to any station</li>
+</ul>
+</div>
+<div style="flex: 1 1 520px; min-width: 0; position: relative; height: 420px">
+<div aria-hidden="true" style="position: absolute; left: 0; right: 0; top: 50%; height: 190px; transform: translateY(-50%); overflow: hidden">
+<div class="pp-speed" style="position: absolute; inset: 0 -340px 0 0; display: flex; flex-direction: column; justify-content: space-around">
+<span style="display: block; height: 6px; width: 70%; margin-left: 8%; border-radius: 6px; background: #141414; opacity: .12"></span>
+<span style="display: block; height: 10px; width: 55%; margin-left: 30%; border-radius: 6px; background: #E10600; opacity: .7"></span>
+<span style="display: block; height: 6px; width: 80%; margin-left: 2%; border-radius: 6px; background: #141414; opacity: .12"></span>
+<span style="display: block; height: 8px; width: 45%; margin-left: 40%; border-radius: 6px; background: #F5B400; opacity: .8"></span>
+</div>
+</div>
+<div class="pp-drive" style="position: absolute; inset: 0; display: flex; align-items: center; justify-content: center">
+<img class="pp-bob" src="assets/racer.png" alt="The PowerPit mascot, a smiling green battery in a red race car" style="width: 100%; max-width: 560px; height: auto">
+</div>
+<div class="pp-check" aria-hidden="true" style="position: absolute; left: 6%; right: 6%; bottom: 10px; height: 20px; border-radius: 4px; opacity: .9"></div>
+</div>
+</section>
+
+<!-- Ticker -->
+<div style="background: #E10600; color: #fff; overflow: hidden; transform: rotate(-1.2deg); margin: 0 -20px; box-shadow: 0 12px 30px -18px rgba(0,0,0,.5)">
+<div class="pp-marquee" style="display: flex; width: max-content; gap: 0; padding: 16px 0; font-weight: 800; font-style: italic; font-size: 24px; white-space: nowrap">
+<span style="display: inline-flex; align-items: center; gap: 22px; padding-right: 22px">No app needed<svg aria-hidden="true" width="18" height="24" viewBox="0 0 18 24"><path d="M11 0 1 14h7l-2 10L17 9h-7z" fill="#F5B400"/></svg></span><span style="display: inline-flex; align-items: center; gap: 22px; padding-right: 22px">Apple Pay, Google Pay or any card<svg aria-hidden="true" width="18" height="24" viewBox="0 0 18 24"><path d="M11 0 1 14h7l-2 10L17 9h-7z" fill="#F5B400"/></svg></span><span style="display: inline-flex; align-items: center; gap: 22px; padding-right: 22px">Return to any PowerPit station<svg aria-hidden="true" width="18" height="24" viewBox="0 0 18 24"><path d="M11 0 1 14h7l-2 10L17 9h-7z" fill="#F5B400"/></svg></span><span style="display: inline-flex; align-items: center; gap: 22px; padding-right: 22px">Charge while you keep moving<svg aria-hidden="true" width="18" height="24" viewBox="0 0 18 24"><path d="M11 0 1 14h7l-2 10L17 9h-7z" fill="#F5B400"/></svg></span><span style="display: inline-flex; align-items: center; gap: 22px; padding-right: 22px">No app needed<svg aria-hidden="true" width="18" height="24" viewBox="0 0 18 24"><path d="M11 0 1 14h7l-2 10L17 9h-7z" fill="#F5B400"/></svg></span><span style="display: inline-flex; align-items: center; gap: 22px; padding-right: 22px">Apple Pay, Google Pay or any card<svg aria-hidden="true" width="18" height="24" viewBox="0 0 18 24"><path d="M11 0 1 14h7l-2 10L17 9h-7z" fill="#F5B400"/></svg></span><span style="display: inline-flex; align-items: center; gap: 22px; padding-right: 22px">Return to any PowerPit station<svg aria-hidden="true" width="18" height="24" viewBox="0 0 18 24"><path d="M11 0 1 14h7l-2 10L17 9h-7z" fill="#F5B400"/></svg></span><span style="display: inline-flex; align-items: center; gap: 22px; padding-right: 22px">Charge while you keep moving<svg aria-hidden="true" width="18" height="24" viewBox="0 0 18 24"><path d="M11 0 1 14h7l-2 10L17 9h-7z" fill="#F5B400"/></svg></span><span style="display: inline-flex; align-items: center; gap: 22px; padding-right: 22px">No app needed<svg aria-hidden="true" width="18" height="24" viewBox="0 0 18 24"><path d="M11 0 1 14h7l-2 10L17 9h-7z" fill="#F5B400"/></svg></span><span style="display: inline-flex; align-items: center; gap: 22px; padding-right: 22px">Apple Pay, Google Pay or any card<svg aria-hidden="true" width="18" height="24" viewBox="0 0 18 24"><path d="M11 0 1 14h7l-2 10L17 9h-7z" fill="#F5B400"/></svg></span><span style="display: inline-flex; align-items: center; gap: 22px; padding-right: 22px">Return to any PowerPit station<svg aria-hidden="true" width="18" height="24" viewBox="0 0 18 24"><path d="M11 0 1 14h7l-2 10L17 9h-7z" fill="#F5B400"/></svg></span><span style="display: inline-flex; align-items: center; gap: 22px; padding-right: 22px">Charge while you keep moving<svg aria-hidden="true" width="18" height="24" viewBox="0 0 18 24"><path d="M11 0 1 14h7l-2 10L17 9h-7z" fill="#F5B400"/></svg></span><span style="display: inline-flex; align-items: center; gap: 22px; padding-right: 22px">No app needed<svg aria-hidden="true" width="18" height="24" viewBox="0 0 18 24"><path d="M11 0 1 14h7l-2 10L17 9h-7z" fill="#F5B400"/></svg></span><span style="display: inline-flex; align-items: center; gap: 22px; padding-right: 22px">Apple Pay, Google Pay or any card<svg aria-hidden="true" width="18" height="24" viewBox="0 0 18 24"><path d="M11 0 1 14h7l-2 10L17 9h-7z" fill="#F5B400"/></svg></span><span style="display: inline-flex; align-items: center; gap: 22px; padding-right: 22px">Return to any PowerPit station<svg aria-hidden="true" width="18" height="24" viewBox="0 0 18 24"><path d="M11 0 1 14h7l-2 10L17 9h-7z" fill="#F5B400"/></svg></span><span style="display: inline-flex; align-items: center; gap: 22px; padding-right: 22px">Charge while you keep moving<svg aria-hidden="true" width="18" height="24" viewBox="0 0 18 24"><path d="M11 0 1 14h7l-2 10L17 9h-7z" fill="#F5B400"/></svg></span>
+</div>
+</div>
+
+<!-- How it works -->
+<section id="how" style="max-width: 1240px; margin: 0 auto; padding: 110px 32px 90px">
+<h2 style="margin: 0; font-size: clamp(40px, 5vw, 64px); font-weight: 900; font-style: italic; letter-spacing: -0.02em; line-height: 1">In and out like a pit crew.</h2>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 22px; margin-top: 48px">
+<div style="background: #F3F3F1; border-radius: 26px; padding: 32px; position: relative; overflow: hidden">
+<div style="font-size: 120px; font-weight: 900; font-style: italic; line-height: .8; color: #E10600; opacity: .14; position: absolute; right: 18px; top: 14px" aria-hidden="true">1</div>
+<div style="width: 58px; height: 58px; border-radius: 18px; background: #141414; display: grid; place-items: center"><svg aria-hidden="true" width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round"><path d="M8.5 7.5a6 6 0 0 1 0 9M12 5a9.5 9.5 0 0 1 0 14M15.5 2.5a13 13 0 0 1 0 19"/></svg></div>
+<h3 style="margin: 26px 0 10px; font-size: 30px; font-weight: 800; font-style: italic">Tap</h3>
+<p style="margin: 0; font-size: 18px; line-height: 1.5; color: #3A3A3A">Tap any contactless card, Apple Pay or Google Pay on the reader. We place a $5 hold, nothing more.</p>
+</div>
+<div style="background: #F3F3F1; border-radius: 26px; padding: 32px; position: relative; overflow: hidden">
+<div style="font-size: 120px; font-weight: 900; font-style: italic; line-height: .8; color: #E10600; opacity: .14; position: absolute; right: 18px; top: 14px" aria-hidden="true">2</div>
+<div style="width: 58px; height: 58px; border-radius: 18px; background: #A8D80B; display: grid; place-items: center"><svg aria-hidden="true" width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#141414" stroke-width="2.2" stroke-linejoin="round"><rect x="7" y="3" width="10" height="18" rx="3"/><path d="M12.5 8 10 12.5h4L11.5 17"/></svg></div>
+<h3 style="margin: 26px 0 10px; font-size: 30px; font-weight: 800; font-style: italic">Grab</h3>
+<p style="margin: 0; font-size: 18px; line-height: 1.5; color: #3A3A3A">A slot unlocks and a fully charged battery slides out. Plug in your phone and keep doing your thing.</p>
+</div>
+<div style="background: #F3F3F1; border-radius: 26px; padding: 32px; position: relative; overflow: hidden">
+<div style="font-size: 120px; font-weight: 900; font-style: italic; line-height: .8; color: #E10600; opacity: .14; position: absolute; right: 18px; top: 14px" aria-hidden="true">3</div>
+<div style="width: 58px; height: 58px; border-radius: 18px; background: #E10600; display: grid; place-items: center"><svg aria-hidden="true" width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12a8 8 0 1 0 2.5-5.8"/><path d="M4 4v4h4"/></svg></div>
+<h3 style="margin: 26px 0 10px; font-size: 30px; font-weight: 800; font-style: italic">Return</h3>
+<p style="margin: 0; font-size: 18px; line-height: 1.5; color: #3A3A3A">Slide it into any PowerPit station. You pay for the time you had it, and the rest of the hold is released.</p>
+</div>
+</div>
+</section>
+
+<!-- Pricing -->
+<section id="pricing" style="background: #141414; color: #fff; position: relative">
+<div class="pp-check" aria-hidden="true" style="height: 20px; opacity: .9"></div>
+<div style="max-width: 1240px; margin: 0 auto; padding: 90px 32px 100px; display: flex; flex-wrap: wrap; gap: 48px; align-items: flex-start">
+<div style="flex: 1 1 440px; min-width: 0">
+<h2 style="margin: 0; font-size: clamp(40px, 5vw, 64px); font-weight: 900; font-style: italic; letter-spacing: -0.02em; line-height: 1">Priced by the lap.</h2>
+<p style="margin: 18px 0 0; font-size: 19px; line-height: 1.5; color: #C9C9C9; max-width: 40ch">Simple, posted on every station, charged when you return it.</p>
+<div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; margin-top: 36px">
+<div style="background: #222; border-radius: 20px; padding: 22px 18px; border-top: 4px solid #F5B400"><div style="font-size: 44px; font-weight: 800; font-style: italic; line-height: 1">$0.50</div><div style="margin-top: 8px; font-size: 15px; color: #C9C9C9">to start</div></div>
+<div style="background: #222; border-radius: 20px; padding: 22px 18px; border-top: 4px solid #A8D80B"><div style="font-size: 44px; font-weight: 800; font-style: italic; line-height: 1">$2</div><div style="margin-top: 8px; font-size: 15px; color: #C9C9C9">every 30 minutes</div></div>
+<div style="background: #222; border-radius: 20px; padding: 22px 18px; border-top: 4px solid #E10600"><div style="font-size: 44px; font-weight: 800; font-style: italic; line-height: 1">$16</div><div style="margin-top: 8px; font-size: 15px; color: #C9C9C9">max per rental</div></div>
+</div>
+<ul style="list-style: none; padding: 0; margin: 26px 0 0; display: flex; flex-direction: column; gap: 12px; font-size: 17px; color: #E6E6E6">
+<li>Back within a minute? You only pay the $0.50.</li>
+<li>Not back within 24 hours? The battery's yours, plus a $45 lost fee.</li>
+</ul>
+</div>
+<div style="flex: 1 1 420px; min-width: 0; background: #fff; color: #141414; border-radius: 30px; padding: 34px; box-shadow: 0 30px 60px -30px rgba(225,6,0,.55)">
+<div style="display: flex; align-items: center; gap: 10px; font-weight: 700; font-size: 15px; color: #6B6B6B"><span class="pp-blink" style="width: 10px; height: 10px; border-radius: 50%; background: #E10600; display: inline-block"></span>Lap timer</div>
+<h3 style="margin: 10px 0 0; font-size: 28px; font-weight: 800; font-style: italic">How long do you need it?</h3>
+<div role="group" aria-label="Rental length" style="display: flex; flex-wrap: wrap; gap: 8px; margin-top: 20px">
+<button class="pp-chip" type="button" data-min="30" aria-pressed="false" style="font-family: inherit; font-weight: 700; font-size: 16px; padding: 11px 18px; border-radius: 999px; border: 2px solid #141414; cursor: pointer; background: #fff; color: #141414">30 min</button><button class="pp-chip" type="button" data-min="60" aria-pressed="true" style="font-family: inherit; font-weight: 700; font-size: 16px; padding: 11px 18px; border-radius: 999px; border: 2px solid #141414; cursor: pointer; background: #141414; color: #fff">1 hour</button><button class="pp-chip" type="button" data-min="120" aria-pressed="false" style="font-family: inherit; font-weight: 700; font-size: 16px; padding: 11px 18px; border-radius: 999px; border: 2px solid #141414; cursor: pointer; background: #fff; color: #141414">2 hours</button><button class="pp-chip" type="button" data-min="180" aria-pressed="false" style="font-family: inherit; font-weight: 700; font-size: 16px; padding: 11px 18px; border-radius: 999px; border: 2px solid #141414; cursor: pointer; background: #fff; color: #141414">3 hours</button><button class="pp-chip" type="button" data-min="600" aria-pressed="false" style="font-family: inherit; font-weight: 700; font-size: 16px; padding: 11px 18px; border-radius: 999px; border: 2px solid #141414; cursor: pointer; background: #fff; color: #141414">All day</button>
+</div>
+<div style="margin-top: 26px; display: flex; align-items: baseline; gap: 12px; flex-wrap: wrap">
+<span style="font-size: 88px; font-weight: 900; font-style: italic; letter-spacing: -0.03em; line-height: 1; font-variant-numeric: tabular-nums"><span id="pp-price">$4.50</span></span>
+<span style="font-size: 17px; color: #6B6B6B"><span id="pp-note">total</span></span>
+</div>
+<p style="margin: 14px 0 0; font-size: 16px; line-height: 1.5; color: #3A3A3A"><span id="pp-breakdown">$0.50 to start, plus 2 × $2 for 60 minutes.</span></p>
+</div>
+</div>
+<div class="pp-check" aria-hidden="true" style="height: 20px; opacity: .9"></div>
+</section>
+
+<!-- For businesses -->
+<section id="hosts" style="max-width: 1240px; margin: 0 auto; padding: 110px 32px; display: flex; flex-wrap: wrap; gap: 56px; align-items: center">
+<div style="flex: 1 1 320px; min-width: 0; display: flex; justify-content: center">
+<div aria-hidden="true" style="width: 300px; background: #1C1C1C; border-radius: 26px; padding: 16px; box-shadow: 0 40px 60px -30px rgba(0,0,0,.5)">
+<div style="background: #050505; border-radius: 12px; overflow: hidden; aspect-ratio: 16 / 10; display: grid; grid-template-rows: 1fr auto">
+<div style="display: grid; place-items: center; background: #2A0B09"><img src="assets/wordmark-dark.png" alt="" style="width: 70%"></div>
+<div style="background: #E10600; color: #fff; font-size: 11px; font-weight: 700; padding: 6px 10px">Tap card or phone to rent</div>
+</div>
+<div style="display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; margin-top: 16px">
+<div style="height: 92px; border-radius: 999px; background: #2C2C2C; position: relative; overflow: hidden; box-shadow: inset 0 0 0 2px #3A3A3A"><div class="pp-fill" style="position: absolute; left: 0; right: 0; bottom: 0; height: 100%; background: #A8D80B; animation-delay: 0s"></div></div><div style="height: 92px; border-radius: 999px; background: #2C2C2C; position: relative; overflow: hidden; box-shadow: inset 0 0 0 2px #3A3A3A"><div class="pp-fill" style="position: absolute; left: 0; right: 0; bottom: 0; height: 100%; background: #A8D80B; animation-delay: .4s"></div></div><div style="height: 92px; border-radius: 999px; background: #2C2C2C; position: relative; overflow: hidden; box-shadow: inset 0 0 0 2px #3A3A3A"><div class="pp-fill" style="position: absolute; left: 0; right: 0; bottom: 0; height: 100%; background: #F5B400; animation-delay: .8s"></div></div><div style="height: 92px; border-radius: 999px; background: #2C2C2C; position: relative; overflow: hidden; box-shadow: inset 0 0 0 2px #3A3A3A"><div class="pp-fill" style="position: absolute; left: 0; right: 0; bottom: 0; height: 100%; background: #A8D80B; animation-delay: 1.2s"></div></div><div style="height: 92px; border-radius: 999px; background: #2C2C2C; position: relative; overflow: hidden; box-shadow: inset 0 0 0 2px #3A3A3A"><div class="pp-fill" style="position: absolute; left: 0; right: 0; bottom: 0; height: 100%; background: #A8D80B; animation-delay: 1.6s"></div></div><div style="height: 92px; border-radius: 999px; background: #2C2C2C; position: relative; overflow: hidden; box-shadow: inset 0 0 0 2px #3A3A3A"><div class="pp-fill" style="position: absolute; left: 0; right: 0; bottom: 0; height: 100%; background: #F5B400; animation-delay: 2s"></div></div><div style="height: 92px; border-radius: 999px; background: #2C2C2C; position: relative; overflow: hidden; box-shadow: inset 0 0 0 2px #3A3A3A"><div class="pp-fill" style="position: absolute; left: 0; right: 0; bottom: 0; height: 100%; background: #A8D80B; animation-delay: 2.4s"></div></div><div style="height: 92px; border-radius: 999px; background: #2C2C2C; position: relative; overflow: hidden; box-shadow: inset 0 0 0 2px #3A3A3A"><div class="pp-fill" style="position: absolute; left: 0; right: 0; bottom: 0; height: 100%; background: #A8D80B; animation-delay: 2.8s"></div></div>
+</div>
+</div>
+</div>
+<div style="flex: 1 1 520px; min-width: 0">
+<h2 style="margin: 0; font-size: clamp(40px, 5vw, 64px); font-weight: 900; font-style: italic; letter-spacing: -0.02em; line-height: 1">Give your customers a reason to stay.</h2>
+<p style="margin: 20px 0 0; font-size: 20px; line-height: 1.5; color: #3A3A3A; max-width: 42ch">Restaurants, bars, gyms and clubs host PowerPit stations. Guests charge up without leaving, and you earn from every rental.</p>
+<div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; margin-top: 32px">
+<div style="border: 2px solid #ECECEC; border-radius: 20px; padding: 20px"><div style="font-weight: 800; font-size: 19px">Free station</div><div style="margin-top: 6px; font-size: 16px; color: #555; line-height: 1.45">We install it, stock it and keep it running.</div></div>
+<div style="border: 2px solid #ECECEC; border-radius: 20px; padding: 20px"><div style="font-weight: 800; font-size: 19px">A share of every rental</div><div style="margin-top: 6px; font-size: 16px; color: #555; line-height: 1.45">Paid out to you for rentals at your location.</div></div>
+<div style="border: 2px solid #ECECEC; border-radius: 20px; padding: 20px"><div style="font-weight: 800; font-size: 19px">Your own dashboard</div><div style="margin-top: 6px; font-size: 16px; color: #555; line-height: 1.45">See rentals and earnings for your station anytime.</div></div>
+<div style="border: 2px solid #ECECEC; border-radius: 20px; padding: 20px"><div style="font-weight: 800; font-size: 19px">Your promos on screen</div><div style="margin-top: 6px; font-size: 16px; color: #555; line-height: 1.45">The station screen can feature your specials.</div></div>
+</div>
+<a href="mailto:[YOUR EMAIL]" class="pp-btn" style="display: inline-block; margin-top: 32px; background: #E10600; color: #fff; text-decoration: none; font-weight: 700; font-size: 17px; padding: 16px 26px; border-radius: 999px">Get a station for your business</a>
+</div>
+</section>
+
+<!-- FAQ -->
+<section id="faq" style="background: #F3F3F1">
+<div style="max-width: 880px; margin: 0 auto; padding: 100px 32px">
+<h2 style="margin: 0 0 32px; font-size: clamp(40px, 5vw, 56px); font-weight: 900; font-style: italic; letter-spacing: -0.02em; line-height: 1">Questions from the pit lane</h2>
+<details style="background: #fff; border-radius: 20px; padding: 0 24px; margin-bottom: 12px">
+<summary style="display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 22px 0; font-weight: 700; font-size: 19px">Do I need an app or an account?<span class="pp-plus" aria-hidden="true" style="font-size: 28px; font-weight: 500; color: #E10600; transition: transform .2s; line-height: 1">+</span></summary>
+<p style="margin: 0 0 22px; font-size: 17px; line-height: 1.55; color: #3A3A3A">No. Just tap a contactless card, Apple Pay or Google Pay on the station’s reader and a battery pops out.</p>
+</details><details style="background: #fff; border-radius: 20px; padding: 0 24px; margin-bottom: 12px">
+<summary style="display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 22px 0; font-weight: 700; font-size: 19px">What is the $5 hold?<span class="pp-plus" aria-hidden="true" style="font-size: 28px; font-weight: 500; color: #E10600; transition: transform .2s; line-height: 1">+</span></summary>
+<p style="margin: 0 0 22px; font-size: 17px; line-height: 1.55; color: #3A3A3A">When you rent, we place a temporary $5 hold on your card. When you return the battery you pay only for the time you had it, and the rest of the hold is released.</p>
+</details><details style="background: #fff; border-radius: 20px; padding: 0 24px; margin-bottom: 12px">
+<summary style="display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 22px 0; font-weight: 700; font-size: 19px">Can I return it to a different station?<span class="pp-plus" aria-hidden="true" style="font-size: 28px; font-weight: 500; color: #E10600; transition: transform .2s; line-height: 1">+</span></summary>
+<p style="margin: 0 0 22px; font-size: 17px; line-height: 1.55; color: #3A3A3A">Yes. Slide it into any PowerPit station with an empty slot and your rental ends right there.</p>
+</details><details style="background: #fff; border-radius: 20px; padding: 0 24px; margin-bottom: 12px">
+<summary style="display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 22px 0; font-weight: 700; font-size: 19px">What if I keep it too long or lose it?<span class="pp-plus" aria-hidden="true" style="font-size: 28px; font-weight: 500; color: #E10600; transition: transform .2s; line-height: 1">+</span></summary>
+<p style="margin: 0 0 22px; font-size: 17px; line-height: 1.55; color: #3A3A3A">Every rental tops out at $16. If it isn’t back within 24 hours, it’s yours to keep and we charge a $45 lost fee on top.</p>
+</details><details style="background: #fff; border-radius: 20px; padding: 0 24px; margin-bottom: 12px">
+<summary style="display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 22px 0; font-weight: 700; font-size: 19px">How do I get a station at my business?<span class="pp-plus" aria-hidden="true" style="font-size: 28px; font-weight: 500; color: #E10600; transition: transform .2s; line-height: 1">+</span></summary>
+<p style="margin: 0 0 22px; font-size: 17px; line-height: 1.55; color: #3A3A3A">Email us and tell us about your spot. We handle the station, the batteries and the upkeep, and you earn a share of every rental there.</p>
+</details>
+</div>
+</section>
+
+<!-- Footer -->
+<footer style="background: #141414; color: #C9C9C9">
+<div style="max-width: 1240px; margin: 0 auto; padding: 56px 32px; display: flex; flex-wrap: wrap; gap: 28px; align-items: center">
+<img src="assets/wordmark-dark.png" alt="PowerPit" style="height: 34px; width: auto">
+<span style="font-size: 15px">Now rolling out across Phoenix, Arizona.</span>
+<nav style="margin-left: auto; display: flex; gap: 22px; flex-wrap: wrap; font-size: 15px">
+<a href="#how" style="color: #fff; text-decoration: none">How it works</a>
+<a href="#pricing" style="color: #fff; text-decoration: none">Pricing</a>
+<a href="#hosts" style="color: #fff; text-decoration: none">For businesses</a>
+<a href="mailto:[YOUR EMAIL]" style="color: #fff; text-decoration: none">Contact</a>
+</nav>
+<div style="flex-basis: 100%; font-size: 13px; color: #8A8A8A">© 2026 PowerPit. All rights reserved.</div>
+</div>
+</footer>
+</div>
+<script src="script.js"></script>
+</body>
+</html>

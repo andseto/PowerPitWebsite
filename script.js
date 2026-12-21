@@ -36,7 +36,7 @@ function ppChips(buttons, attr, onPick) {
 // Sample ads on the screen mockup.
 (function () {
   var ads = [
-    { src: "assets/ad-wings.jpg", alt: "Sample ad: Wing night every Wednesday, 6 wings for $6, traditional or boneless" },
+    { src: "assets/ad-wings.jpg", alt: "Sample ad: Traditional vs boneless wings, 6 free wings with a $10 purchase" },
     { src: "assets/ad-beer.jpg", alt: "Sample ad: Friday happy hour at 8 PM, a tall glass of beer on a bar" },
     { src: "assets/ad-bowling.jpg", alt: "Sample ad: Bowling night with neon lights, $50 entry with free food, drinks and parking" },
   ];

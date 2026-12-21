@@ -54,6 +54,8 @@ to{transform:none}
 
 .pp-chip:focus-visible,.pp-btn:focus-visible,summary:focus-visible{outline:3px solid #2266DD;outline-offset:3px}
 
+input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid #2266DD;outline-offset:1px;border-color:#141414}
+
 summary{cursor:pointer;list-style:none}
 summary::-webkit-details-marker{display:none}
 details[open] .pp-plus{transform:rotate(45deg)}

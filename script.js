@@ -17,7 +17,7 @@ function ppChips(buttons, attr, onPick) {
   });
 }
 
-// Host earnings estimate: rentals a week × about $4.50 a rental, host keeps 10–20%.
+// Host earnings estimate: rentals a week × about $4.50 a rental, host keeps 15%.
 (function () {
   var earn = document.getElementById("pp-earn");
   var gross = document.getElementById("pp-gross");
@@ -28,7 +28,7 @@ function ppChips(buttons, attr, onPick) {
   }
   ppChips(buttons, "rentals", function (value) {
     var g = Number(value) * (52 / 12) * 450;
-    earn.textContent = dollars(g * 0.1) + "–" + dollars(g * 0.2);
+    earn.textContent = dollars(g * 0.15);
     gross.textContent = dollars(g);
   });
 })();

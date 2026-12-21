@@ -27,6 +27,10 @@ to{transform:translateX(-50%)}
 70%,100%{height:100%}
 }
 
+@keyframes pp-fillx{0%{width:18%}
+70%,100%{width:100%}
+}
+
 @keyframes pp-blink{0%,100%{opacity:1}
 50%{opacity:.25}
 }
@@ -42,6 +46,7 @@ to{transform:none}
 .pp-marquee{animation:pp-marquee 28s linear infinite}
 
 .pp-fill{animation:pp-fill 3.2s ease-out infinite}
+.pp-fillx{animation:pp-fillx 3.2s ease-out infinite}
 .pp-blink{animation:pp-blink 1.4s ease-in-out infinite}
 
 .pp-btn{transition:transform .15s,box-shadow .15s}
@@ -53,6 +58,6 @@ summary{cursor:pointer;list-style:none}
 summary::-webkit-details-marker{display:none}
 details[open] .pp-plus{transform:rotate(45deg)}
 
-@media (prefers-reduced-motion: reduce){.pp-drive,.pp-bob,.pp-speed,.pp-marquee,.pp-fill,.pp-blink{animation:none}
+@media (prefers-reduced-motion: reduce){.pp-drive,.pp-bob,.pp-speed,.pp-marquee,.pp-fill,.pp-fillx,.pp-blink{animation:none}
 }
 

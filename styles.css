@@ -60,6 +60,69 @@ summary{cursor:pointer;list-style:none}
 summary::-webkit-details-marker{display:none}
 details[open] .pp-plus{transform:rotate(45deg)}
 
+section[id],h3[id],#sources{scroll-margin-top:96px}
+
+@media (max-width: 720px){section[id],h3[id],#sources{scroll-margin-top:108px}
+}
+
+.pp-nav{scrollbar-width:none}
+.pp-nav::-webkit-scrollbar{display:none}
+
+.pp-header{box-shadow:0 1px 0 rgba(0,0,0,.06)}
+
+@media (max-width: 720px){
+.pp-header-in{padding:10px 18px 0 !important;gap:10px 12px !important}
+
+.pp-logo img{height:32px !important}
+
+.pp-head-cta{margin-left:auto;padding:10px 16px !important;font-size:14px !important}
+
+.pp-nav{order:3;flex-basis:100%;margin:0 -18px !important;padding:0 10px 2px;flex-wrap:nowrap !important;overflow-x:auto;gap:2px !important;font-size:15px !important}
+
+.pp-nav a{flex:none;padding:11px 10px;white-space:nowrap}
+
+.pp-hero{padding:22px 20px 34px !important;gap:8px !important}
+
+.pp-hero-art{height:230px !important;flex-basis:100% !important}
+
+.pp-ticker{font-size:18px !important;padding:12px 0 !important}
+
+.pp-sec{padding-top:60px !important;padding-bottom:60px !important;padding-left:20px !important;padding-right:20px !important}
+
+.pp-gap{margin-top:56px !important}
+
+.pp-panel{padding:24px 20px !important;border-radius:24px !important}
+
+.pp-tiles{gap:8px !important}
+
+.pp-tiles > div{padding:16px 12px !important}
+
+.pp-tiles > div > div:first-child{font-size:30px !important}
+
+.pp-tiles > div > div:last-child{font-size:13px !important}
+
+.pp-chips{display:grid !important;grid-template-columns:1fr 1fr}
+
+.pp-chips3{grid-template-columns:1fr 1fr 1fr}
+
+.pp-chips .pp-chip{padding:12px 8px !important;font-size:15px !important;text-align:center}
+
+.pp-chips3 .pp-chip{font-size:13px !important;padding:12px 4px !important}
+
+.pp-band{font-size:12px !important;padding:8px 12px !important;gap:2px 12px !important}
+
+.pp-fnav{margin-left:0 !important;gap:0 4px !important}
+
+.pp-fnav a{padding:10px 8px;margin-left:-8px}
+
+.pp-fn{padding:6px 4px}
+
+}
+
+@media (max-width: 380px){.pp-chips3{grid-template-columns:1fr 1fr}
+.pp-tiles > div > div:first-child{font-size:26px !important}
+}
+
 @media (prefers-reduced-motion: reduce){.pp-drive,.pp-bob,.pp-speed,.pp-marquee,.pp-fill,.pp-fillx,.pp-blink{animation:none}
 }
 

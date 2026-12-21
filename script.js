@@ -37,8 +37,8 @@ function ppChips(buttons, attr, onPick) {
 (function () {
   var ads = [
     { src: "assets/ad-wings.jpg", alt: "Sample ad: Wing night every Wednesday, 6 wings for $6, traditional or boneless" },
-    { src: "assets/ad-beer.jpg", alt: "Sample ad: Friday happy hour 5 to 8 PM, $4 drafts and $6 wells" },
-    { src: "assets/ad-bowling.jpg", alt: "Sample ad: Bowling night Saturdays at 8 PM, unlimited games $15, shoes included" },
+    { src: "assets/ad-beer.jpg", alt: "Sample ad: Friday happy hour at 8 PM, a tall glass of beer on a bar" },
+    { src: "assets/ad-bowling.jpg", alt: "Sample ad: Bowling night with neon lights, $50 entry with free food, drinks and parking" },
   ];
   var img = document.getElementById("pp-promo-img");
   var buttons = document.querySelectorAll("button[data-promo]");

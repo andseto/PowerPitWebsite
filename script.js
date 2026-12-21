@@ -36,9 +36,9 @@ function ppChips(buttons, attr, onPick) {
 // Sample ads on the screen mockup.
 (function () {
   var ads = [
-    { src: "assets/ad-wings.jpg", alt: "Sample ad: Traditional vs boneless wings, 6 free wings with a $10 purchase" },
-    { src: "assets/ad-beer.jpg", alt: "Sample ad: Friday happy hour at 8 PM, a tall glass of beer on a bar" },
-    { src: "assets/ad-bowling.jpg", alt: "Sample ad: Bowling night with neon lights, $50 entry with free food, drinks and parking" },
+    { src: "assets/ad-burger.jpg", alt: "Sample ad: Brick and Bun burger night, $12 burger combo with a free shake upgrade every Friday" },
+    { src: "assets/ad-earbuds.jpg", alt: "Sample ad: Volterra Buds wireless earbuds, premium sound and a 40-hour battery" },
+    { src: "assets/ad-bowling.jpg", alt: "Sample ad: Bowling night at Riverdale Lanes, Friday at 8 PM, free food, drinks and parking" },
   ];
   var img = document.getElementById("pp-promo-img");
   var buttons = document.querySelectorAll("button[data-promo]");

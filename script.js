@@ -117,6 +117,7 @@ function ppChips(buttons, attr, onPick) {
       .then(function (res) {
         if (res.ok) {
           form.hidden = true;
+          form.style.display = "none"; // the form's inline display:grid would otherwise override "hidden"
           thanks.hidden = false;
           thanks.scrollIntoView({ behavior: "smooth", block: "center" });
           return;

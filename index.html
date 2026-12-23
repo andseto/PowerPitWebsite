@@ -338,7 +338,13 @@
         <h2>Want a station<br> at your place?</h2>
         <p>Tell me a bit about your business and I’ll get back to you personally to set up a time to talk.</p>
         <a class="email" href="mailto:powerpitpowerbanks@gmail.com?subject=PowerPit%20station">powerpitpowerbanks@gmail.com</a>
-        <img class="racer" src="assets/racer.png" width="1484" height="711" alt="PowerPit’s battery mascot in a red race car" loading="lazy">
+        <!-- Keep the whole front tire from the full logo while excluding the wordmark. -->
+        <svg class="racer" viewBox="-105 -5 1570 755" role="img" aria-label="PowerPit’s battery mascot in a red race car">
+          <clipPath id="racer-only">
+            <path d="M0 0H1340V693H905L810 704 770 744H550L506 700H0Z"/>
+          </clipPath>
+          <image href="assets/logo-full.png" width="1340" height="970" clip-path="url(#racer-only)"/>
+        </svg>
       </div>
       <div>
         <form id="pp-host-form" method="post">

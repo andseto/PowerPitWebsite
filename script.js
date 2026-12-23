@@ -1,12 +1,50 @@
-// PowerPit website. Plain JS, no build step.
+// Keep navigation visible without JS. On narrow screens the toggle reveals it.
+(function () {
+  const toggle = document.querySelector(".menu-toggle");
+  const nav = document.getElementById("main-nav");
+  if (!toggle || !nav) return;
+  const header = toggle.closest("header");
+  toggle.hidden = false;
+
+  function setOpen(open) {
+    toggle.setAttribute("aria-expanded", String(open));
+  }
+
+  toggle.addEventListener("click", () => setOpen(toggle.getAttribute("aria-expanded") !== "true"));
+  header.addEventListener("keydown", (event) => {
+    if (event.key === "Escape" && toggle.getAttribute("aria-expanded") === "true") {
+      setOpen(false);
+      toggle.focus();
+    }
+  });
+  document.addEventListener("click", (event) => {
+    if (!toggle.contains(event.target)) setOpen(false);
+  });
+  document.addEventListener("focusin", (event) => {
+    if (!header.contains(event.target)) setOpen(false);
+  });
+  window.matchMedia("(max-width: 980px)").addEventListener("change", () => setOpen(false));
+})();
+
+// Play each accent once. The unanimated page is fully visible by default.
+(function () {
+  if (!("IntersectionObserver" in window) || window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+  const observer = new IntersectionObserver((entries) => {
+    for (const entry of entries) {
+      if (!entry.isIntersecting) continue;
+      entry.target.classList.add("in-view");
+      observer.unobserve(entry.target);
+    }
+  });
+  document.querySelectorAll(".drawing, .station img, .calculator, .monitor, .findings strong, .racer")
+    .forEach((item) => observer.observe(item));
+})();
 
 function ppChips(buttons, attr, onPick) {
   function select(value) {
     buttons.forEach(function (b) {
       var on = b.dataset[attr] === String(value);
       b.setAttribute("aria-pressed", on ? "true" : "false");
-      b.style.background = on ? "#141414" : "#fff";
-      b.style.color = on ? "#fff" : "#141414";
     });
     onPick(value);
   }
@@ -117,9 +155,9 @@ function ppChips(buttons, attr, onPick) {
       .then(function (res) {
         if (res.ok) {
           form.hidden = true;
-          form.style.display = "none"; // the form's inline display:grid would otherwise override "hidden"
           thanks.hidden = false;
-          thanks.scrollIntoView({ behavior: "smooth", block: "center" });
+          thanks.focus({ preventScroll: true });
+          thanks.scrollIntoView({ block: "center" });
           return;
         }
         return res.json().then(
@@ -137,7 +175,7 @@ function ppChips(buttons, attr, onPick) {
       })
       .then(function () {
         button.disabled = false;
-        button.textContent = "Send";
+        button.textContent = "Send inquiry";
       });
   });
 })();

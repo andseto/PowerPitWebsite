@@ -6,9 +6,9 @@ A plain static site: no build step, no framework.
 
 ```
 index.html     the page
-styles.css     animations and a few shared styles
-script.js      host earnings estimate, sample ads on the screen, business inquiry form
-assets/        logo, racer mascot, station and power bank photos, favicon
+styles.css     page layout, typography and responsive styles
+script.js      navigation, host earnings estimate, screen demos and business inquiry form
+assets/        logo, racer mascot, station and power bank photos, favicon and locally hosted fonts with their licenses
 ```
 
 ## Run it locally

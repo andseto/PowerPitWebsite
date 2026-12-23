@@ -26,6 +26,20 @@
   window.matchMedia("(max-width: 980px)").addEventListener("change", () => setOpen(false));
 })();
 
+// Play each accent once. The unanimated page is fully visible by default.
+(function () {
+  if (!("IntersectionObserver" in window) || window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+  const observer = new IntersectionObserver((entries) => {
+    for (const entry of entries) {
+      if (!entry.isIntersecting) continue;
+      entry.target.classList.add("in-view");
+      observer.unobserve(entry.target);
+    }
+  });
+  document.querySelectorAll(".drawing, .station img, .calculator, .monitor, .findings strong, .racer")
+    .forEach((item) => observer.observe(item));
+})();
+
 function ppChips(buttons, attr, onPick) {
   function select(value) {
     buttons.forEach(function (b) {

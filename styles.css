@@ -525,3 +525,80 @@ footer a:hover { text-decoration: underline; }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { transition: none !important; }
 }
+
+/* Carry the battery's contour lines onto the backdrop, away from the copy. */
+.hero-art::before {
+  content: "";
+  position: absolute;
+  inset: 0 auto 0 -20%;
+  width: max(155%, 65vw);
+  background: url("assets/contours.svg") center / 100% 100% no-repeat;
+  mask-image: linear-gradient(to right, transparent, #000 38%);
+  opacity: .21;
+  pointer-events: none;
+}
+@media (max-width: 760px) {
+  .hero-art::before {
+    left: -28%;
+    width: 170%;
+    mask-image: linear-gradient(transparent, #000 25%);
+  }
+}
+
+/* Only the stripe and progress line track scroll position. */
+@media screen and (prefers-reduced-motion: no-preference) {
+  @supports (animation-timeline: scroll()) {
+    .site-header::after {
+      content: "";
+      position: absolute;
+      inset: auto 0 -1px;
+      height: 3px;
+      pointer-events: none;
+      background: linear-gradient(115deg, var(--red) calc(100% - 20px),
+        transparent 0 calc(100% - 16px), var(--red) 0 calc(100% - 10px),
+        transparent 0 calc(100% - 6px), var(--red) 0);
+      animation: reading-progress linear both;
+      animation-timeline: scroll(root block);
+    }
+    .track {
+      animation: track-shift linear both;
+      animation-timeline: scroll(root block);
+      animation-range: 0 85vh;
+    }
+  }
+
+  .drawing.in-view, .monitor.in-view, .findings strong.in-view {
+    animation: lift-in .55s cubic-bezier(.2,.8,.25,1) var(--delay, 0s) backwards;
+  }
+  @media (min-width: 761px) {
+    .rental-steps li:nth-child(2) { --delay: 85ms; }
+    .rental-steps li:nth-child(3) { --delay: 170ms; }
+  }
+  .findings li:nth-child(even) { --delay: 85ms; }
+  @media (min-width: 981px) {
+    .findings li:nth-child(3) { --delay: 170ms; }
+    .findings li:nth-child(4) { --delay: 255ms; }
+  }
+  .drawing.in-view .signal {
+    transform-box: fill-box;
+    transform-origin: center;
+    animation: charge .48s ease-out calc(.2s + var(--delay, 0s)) backwards;
+  }
+  .station img.in-view { animation: reveal-photo .72s cubic-bezier(.2,.75,.3,1); }
+  .calculator.in-view::before { animation: slide-stripes .55s ease-out; }
+  .racer.in-view { animation: pit-stop .68s cubic-bezier(.22,.78,.24,1) backwards; }
+}
+@keyframes reading-progress { from { transform: translateX(-100%); } to { transform: translateX(0); } }
+@keyframes track-shift { to { transform: translateY(8%); } }
+@keyframes lift-in { from { opacity: .15; transform: translateY(16px); } }
+@keyframes charge {
+  from { opacity: 0; transform: scale(.65); }
+  58% { opacity: 1; transform: scale(1.13); }
+}
+@keyframes reveal-photo { from { clip-path: inset(0 12% 0 0); opacity: .45; } to { clip-path: inset(0); } }
+@keyframes slide-stripes { from { transform: translateX(100%) skew(-30deg); } }
+@keyframes pit-stop {
+  from { opacity: 0; transform: translateX(-28%); }
+  65% { opacity: 1; transform: translateX(3%); }
+  to { transform: translateX(0); }
+}
